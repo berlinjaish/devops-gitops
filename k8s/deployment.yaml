@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: devops-app
-          image: 138994262866.dkr.ecr.ap-south-1.amazonaws.com/devops-app:1-9e1dd78
+          image: 138994262866.dkr.ecr.ap-south-1.amazonaws.com/devops-app:2-440cb1b
           ports:
             - containerPort: 5000
           env:
