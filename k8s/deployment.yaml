@@ -14,12 +14,12 @@ spec:
     spec:
       containers:
         - name: devops-app
-          image: 138994262866.dkr.ecr.ap-south-1.amazonaws.com/devops-app:5-6f1e54b
+          image: 138994262866.dkr.ecr.ap-south-1.amazonaws.com/devops-app:3-a4a892b
           ports:
             - containerPort: 5000
           env:
             - name: APP_VERSION
-              value: "2.0.0"
+              value: "1.0.0"
           readinessProbe:
             httpGet: {path: /health, port: 5000}
             initialDelaySeconds: 5
