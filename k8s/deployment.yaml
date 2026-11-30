@@ -5,7 +5,7 @@ metadata:
   namespace: demo
   labels: {app: devops-app}
 spec:
-  replicas: 2
+  replicas: 5
   selector:
     matchLabels: {app: devops-app}
   template:
